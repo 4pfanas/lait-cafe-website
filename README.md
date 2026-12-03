@@ -1,5 +1,7 @@
 # Lait Cafe · concept website
 
+**Live demo:** https://4pfanas.github.io/lait-cafe-website/
+
 A bilingual (English and Arabic, right-to-left) concept website for **Lait Cafe, Al Jimi, Al Ain**, built as a proposal to replace laitcafe.ae. It is a static [Astro](https://astro.build) site: no server, no database, free to host on Cloudflare Pages, Netlify or Vercel.
 
 | | |
